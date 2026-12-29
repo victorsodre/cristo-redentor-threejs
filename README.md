@@ -2,6 +2,8 @@
 
 **Live demo:** https://victorsodre.github.io/cristo-redentor-threejs/
 
+**Project page:** https://ovictorlab.com/en/projects/christ-the-redeemer
+
 An interactive, single-page Three.js scene of Christ the Redeemer above
 Corcovado. Orbit with a mouse or touch, set the time of day from 0 to 24 hours,
 run a complete day cycle, inspect live performance metrics, and copy a deep link
